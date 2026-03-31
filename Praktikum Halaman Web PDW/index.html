@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Peminatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form id="formPendaftaran">
+            <h2>Pendaftaran Peminatan</h2>
+
+            <div class="input-group">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" placeholder="Nama anda">
+            </div>
+
+            <div class="input-group">
+                <label for="nim">NIM</label>
+                <input type="text" id="nim" placeholder="NIM anda">
+            </div>
+
+            <div class="input-group">
+                <label for="angkatan">Angkatan</label>
+                <select id="angkatan">
+                    <option value="">-- Pilih Angkatan --</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                </select>
+            </div>
+
+            <div class="radio-group">
+                <p>Peminatan pada bidang:</p>
+                <label><input type="radio" name="peminatan" value="Programming"> Programming</label>
+                <label><input type="radio" name="peminatan" value="Desain"> Desain</label>
+                <label><input type="radio" name="peminatan" value="Jaringan"> Jaringan</label>
+                <label><input type="radio" name="peminatan" value="Data"> Data</label>
+            </div>
+
+            <div class="input-group">
+                <label for="tanggal">Tanggal</label>
+                <input type="date" id="tanggal">
+            </div>
+
+            <div class="input-group">
+                <label for="alamat">Alamat</label>
+                <textarea id="alamat" rows="4" placeholder="Tulis alamatmu di sini"></textarea>
+            </div>
+
+            <button type="button" class="btn-submit" onclick="kirimData()">Submit</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
